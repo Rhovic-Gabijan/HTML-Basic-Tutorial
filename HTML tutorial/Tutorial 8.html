@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html>
+    <body>
+        <form>
+            <!--Text-->
+            <input type = "text" placeholder="Name" minlength="3"/><br>
+
+            <!--Email-->
+            <input type = "Email" placeholder="Email"/><br>
+
+            <!--Password-->
+            <input type = "password" placeholder="Password" minlength="3"/><br>
+
+            <!--Number-->
+            <input type = "number" placeholder="number" step="1"/><br>
+            <br>
+            <!--Telephone, search, url-->
+            <input type="tel" placeholder="telephone"/><br>
+            <input type = "search" placeholder="Search"/><br>
+            <input type = "url" placeholder="URL"/><br>
+
+            <!--Date/Time-->
+            <input type = "date" placeholder="date/month/year"/><br>
+            <input type = "datetime-local" placeholder="date/month/year & time"/><br>
+            <input type = "month" placeholder="month & year"/><br>
+            <input type = "week" placeholder="week & year"/><br>
+            <input type = "time" placeholder="time"/><br>
+        </form>
+    </body>
+</html>
+
+<!--Button Element
+file: selection of files
+checkbox: multiple selection
+radio: only one selection
+button:
+reset: reset all value
+submit: submitting the form-->
+
+<html>
+    <body>
+        <form>
+            <!--file-->
+            <input type ="file" accept="image/png" multiple/><br>
+
+            <!--checkbox-->
+            <input  id = "Apple" type="checkbox" checked/>
+            <label for="Apple">Apple</label><br>
+
+            <input  id = "Banana" type="checkbox"/>
+            <label for="Banana">Banana</label><br><br>
+
+            <!--Radio-->
+            <input id="1" name="gadgets" type="radio"/>
+            <label for="1">Tablet</label><br>
+
+            <input id="2" type="radio" name="gadgets"/>
+            <label for="2">Cellphone</label><br>
+
+            <input id="3" type="radio" name="gadgets"/>
+            <label for="3">Laptop</label><br><br>
+
+            <!--Button-->
+            <input type="button" value="Log in"/><br><br>
+
+            <!--Reset-->
+            <input type="reset"/><br><br>
+
+            <!--Other-->
+            <input type="range" min="0" max="100" value="25"/><br>
+            <input type="color"/><br>
+            <input type="hidden"/><br>
+
+            <!--Text Area-->
+            <textarea rows="20" cols="30" placeholder="Sulat ka nhak"></textarea><br>
+            <br><br><br>
+
+        </form>
+    </body>
+</html>
+
+<!--Select-->
+<html>
+    <body>
+        <label for="gege">Choose: </label>
+        <select id="gege" name="Pili ka">
+            <option value="Tao1">Rhovic</option>
+            <option value="Tao2">Gabijan</option>
+            <option value="Tao3">Jhunnalyn</option>
+            <option value="Tao4">Natural</option>
+        </select>
+<br></br>
+
+        <label for="kineme">Choose your Group:</label>
+        <select id="kineme" name="hala">
+            <optgroup label="Groupings">
+                <option value="Groups">Group 1</option>
+                <option value="Groups">Group 2</option>
+            </optgroup>
+            <optgroup label="Members" disabled>
+                <option value="Member">Rhovic</option>
+                <option value="Member">Gabijan</option>
+                
+            </optgroup>
+        </select>
+    </body>
+</html>

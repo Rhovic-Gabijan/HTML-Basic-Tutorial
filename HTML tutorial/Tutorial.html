@@ -1,0 +1,226 @@
+<!--1st-->
+<!DOCTYPE html>
+<html>
+
+  <head>
+    <title>First Website </title>
+  </head>
+
+  <body>
+    <p> Hello world! </p>
+  </body>
+
+</html>
+<!--2nd Comment-->
+<!DOCTYPE html>
+<title>First Website </title> 
+<p> Hello world </p>
+  
+<!--HTML Paragraph "<p></p>"-->
+<p> This is paragraph</p>
+
+<!--HTML Headings-->
+<!--heading have 1 to 6"<h1> to <h6>""-->
+
+<!--  <h1>This is heading 1</h1>
+<h2>This is heading 2</h2>
+<h3>This is heading 3</h3>
+<h4>This is heading 4</h4>
+<h5>This is heading 5</h5>
+<h6>This is heading 6</h6> -->
+
+
+<!--Break Element "<br>"-->
+<p>This is first line.<br>This is second line.</p>
+<!--Text formating elemts
+<b>: Bold
+<strong>: Important
+<i>: italic
+<em>: emphasized
+<mark>: Marked
+<small>: Smaller
+<del>: Deleted
+<ins>: inserted
+<sub>: subscript
+<sup>: superscript-->
+<p>This is <b>Bold</b> text.</p>
+<p>x<sup>2</sup> = X<sub>3</sub></p>
+
+<!--Attributes-->
+<!--Anchor <a href = ></a>: url-->
+<!--href
+target-->
+<a href = "Practical.html" target="_self" >Practical<br></a>
+
+
+<!--Element Attribute <element attribute = "value"> Content here </element>"-->
+
+<!--Image Element <img>
+<img src = "name.png" alt="image"/>
+
+Image attribute
+src: File path
+width: 
+height:
+alt: Text shown when image failed to load-->
+<img src = "Zenitsu.png" width="80%", alt = "error"/><br/>
+<img src ="https://i.pinimg.com/474x/94/6c/89/946c896ba42c7529fff65f9dcc55389a.jpg", alt="no image"/>
+
+<!--Image Links-->
+<a href="https://www.youtube.com" target="_blank">
+  <img src="Zenitsu.png", width="50%", alt="error"></a>
+
+<!--File Paths
+"name.png": Files in the same folder
+"/image/name.png": current folder
+"/images/name.png":current web
+"../name.png": folder one level up from the current folder
+Abosolute path: File's Path is Full specified-->
+
+<!--Audio & Video-->
+
+<!--Source Element <source>
+  <source src = "music.mp3", type = "audio/mp3">
+  <source src = "music.ogg", type = "audio/ogg">
+-->
+<!--Attributes: src, type-->
+<!--<source src = "vid.mp4", type = "video/mp4">-->
+
+<!--Audio Attributes
+src: File path
+controls: play,pause
+autoplay:
+muted: muted by default
+loop: audio reply inifinite times-->
+
+<!--List <li>-->
+<!--Unordered list <ul>:Without numbering
+  Ordered list <ol>: With numbering-->
+<p>Programming Languages</p>
+<ol>
+  <li>C</li>
+  <li>C++</li>
+  <li>C#</li>
+  <li>Java</li>
+  <li>Python</li>
+</ol>
+
+<ul>
+    <li>Fruit</li>
+    <ul>
+        <li>Orange</li>
+        <li>Mango</li>
+    </ul>
+    <li>Vegetable</li>
+    <ul>
+      <li>Cabbage</li>
+      <li>Celery</li>
+  </ul>
+</ul>
+
+<!--Table-->
+<!--
+<table>: Table element
+<tr>: Table row
+<th>: Table header
+<td>: Table data
+<caption>: Caption element-->
+  <style>
+    table, tr, th, td {
+      border-width: 1px;
+      border-color: black;
+      border-style: solid;
+    }
+    caption{
+      text-align: center;
+  
+    }
+  </style>
+
+<table>
+  <tr>
+    <th>Student No.</th>
+    <th>Name</th>
+    <th>Program</th>
+  </tr>
+  <tr>
+    <td>20240088-E</td>
+    <td>Gabijan, Rhovic M.</td>
+    <td>Computer Engineering</td>
+  </tr>
+  <tr>
+    <td>20240188-E</td>
+    <td>Natural, Jhunnalyn A.</td>
+    <td>Business Administration Major in Marketing</td>
+  </tr>
+</table>
+<br>
+<!---->
+<table>
+  <caption>Grades</caption>
+<thead>
+  <tr>
+    <th rowspan="2">Name</th>
+    <th colspan="2">Subjects</th>
+  </tr>
+  <tr>
+  
+    <td>C++</td>
+    <td>Java</td>
+  </tr>
+</thead>
+<tbody>
+  <tr>
+    <td>Rhovic Gabijan</td>
+    <td>1.25</td>
+    <td>1.00</td>
+  </tr>
+</tbody>
+</table>
+
+<!--Other Table Tags
+<colgroup>
+<col>
+<thead>
+<tbody>
+<tfoot>-->
+
+<!--form Attributes
+action: 
+method:
+target:-->
+
+<form action ="/action_page.php" target="_blank">
+  <label>Email: </label>
+  <input type = "email"><br>
+  
+  <label>Password: </label>
+  <input type = "password"><br>
+  
+  <input type = "submit"/>
+</form>
+
+<!--Input Attributes
+type: Specifies type of input
+name: 
+value: Specifies default value of the input
+required:
+disabled
+readonly: field can be only read
+
+Text Field Types
+text: normal text field
+email:
+password:
+number:
+tel: telephone number format
+search:
+url:-->
+
+<!--BUTTON TYPES-->
+<!--
+<input type = "file"/><br>
+<input type = "checkbox"/><br>
+<input type = "radio"/><br>
+<input type = "reset"/><br>
+<input type = "submit"/><br>-->
